@@ -66,6 +66,42 @@ export const HeroSection = styled(Box)(({ theme }) => ({
   },
 }));
 
+export const HeroContentWrapper = styled(Box)(({ theme }) => ({
+  position: "relative",
+  zIndex: 1,
+  display: "flex",
+  alignItems: "center",
+  gap: "48px",
+  width: "100%",
+
+  [theme.breakpoints.down("md")]: {
+    flexDirection: "column",
+    gap: "32px",
+  },
+}));
+
+export const HeroImage = styled("img")(({ theme }) => ({
+  width: "280px",
+  height: "auto",
+  maxHeight: "400px",
+  objectFit: "contain",
+  borderRadius: "16px",
+  flexShrink: 0,
+  animation: `${fadeInUp} 1s cubic-bezier(0.22, 1, 0.36, 1) 0.8s forwards`,
+  opacity: 0,
+  filter: "drop-shadow(0 8px 32px rgba(0, 0, 0, 0.4))",
+
+  [theme.breakpoints.down("md")]: {
+    width: "200px",
+    maxHeight: "280px",
+  },
+
+  [theme.breakpoints.down("sm")]: {
+    width: "160px",
+    maxHeight: "220px",
+  },
+}));
+
 export const HeroContent = styled(Box)(({ theme }) => ({
   position: "relative",
   zIndex: 1,

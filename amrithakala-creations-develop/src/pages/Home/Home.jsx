@@ -3,14 +3,17 @@ import { useTranslation } from "react-i18next";
 import {
   HeroSection,
   HeroContent,
+  HeroContentWrapper,
   HeroTitle,
   HeroDescription,
   HeroButtonGroup,
   PrimaryButton,
   SecondaryButton,
+  HeroImage,
 } from "./Home.styles";
 import homeBgImage from "../../assets/images/homeBgImage.png";
 import mobileBgImage from "../../assets/images/mobile-bg.png";
+import heroInstrument from "../../assets/images/heroInstrument.png";
 
 const Home = () => {
   const { t } = useTranslation();
@@ -26,20 +29,23 @@ const Home = () => {
         },
       })}
     >
-      <HeroContent>
-        <HeroTitle>{t("home.title")}</HeroTitle>
-        <HeroDescription>{t("home.description")}</HeroDescription>
+      <HeroContentWrapper>
+        <HeroContent>
+          <HeroTitle>{t("home.title")}</HeroTitle>
+          <HeroDescription>{t("home.description")}</HeroDescription>
 
-        <HeroButtonGroup>
-          <PrimaryButton component={Link} to="/bookings">
-            {t("home.bookNow")}
-          </PrimaryButton>
+          <HeroButtonGroup>
+            <PrimaryButton component={Link} to="/bookings">
+              {t("home.bookNow")}
+            </PrimaryButton>
 
-          <SecondaryButton component={Link} to="/about-us">
-            {t("home.aboutUs")}
-          </SecondaryButton>
-        </HeroButtonGroup>
-      </HeroContent>
+            <SecondaryButton component={Link} to="/about-us">
+              {t("home.aboutUs")}
+            </SecondaryButton>
+          </HeroButtonGroup>
+        </HeroContent>
+        <HeroImage src={heroInstrument} alt="Traditional instrument" />
+      </HeroContentWrapper>
     </HeroSection>
   );
 };
