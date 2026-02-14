@@ -1,12 +1,29 @@
 import { styled } from "@mui/material/styles";
 import { Box, Typography, Button } from "@mui/material";
+import bookingsBg from "../../assets/images/bookingsBg.png";
 
 export const FormWrapper = styled(Box)(() => ({
   minHeight: "100vh",
   display: "flex",
   justifyContent: "center",
   padding: "100px 16px 60px",
-  background: "linear-gradient(180deg, var(--color-primary-darkest) 0%, var(--color-dark) 30%)",
+  backgroundImage: `url(${bookingsBg})`,
+  backgroundSize: "cover",
+  backgroundPosition: "center top",
+  backgroundRepeat: "no-repeat",
+  backgroundAttachment: "fixed",
+  position: "relative",
+  "&::before": {
+    content: '""',
+    position: "absolute",
+    inset: 0,
+    background: "rgba(0, 0, 0, 0.65)",
+    zIndex: 0,
+  },
+  "& > *": {
+    position: "relative",
+    zIndex: 1,
+  },
 }));
 
 export const FormCard = styled(Box)(() => ({
