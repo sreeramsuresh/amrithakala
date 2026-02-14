@@ -65,7 +65,16 @@
     "required": "ആവശ്യമാണ്"
   },
   "gallery": {
-    "title": "ഗാലറി"
+    "title": "ഗാലറി",
+    "gridTitle": "എല്ലാ ചിത്രങ്ങളും",
+    "kathakali": "കഥകളി",
+    "chendaMelam": "ചെണ്ട മേളം",
+    "mohiniyattam": "മോഹിനിയാട്ടം",
+    "theyyam": "തെയ്യം",
+    "sopanaSangeetham": "സോപാന സംഗീതം",
+    "dramaStage": "നാടക അരങ്ങ്",
+    "koodiyattam": "കൂടിയാട്ടം",
+    "fusionMusic": "ഫ്യൂഷൻ മ്യൂസിക്"
   },
   "footer": {
     "copyright": "© {{year}} അമൃതകല ക്രിയേഷൻസ്. എല്ലാ അവകാശങ്ങളും സംരക്ഷിതം.",

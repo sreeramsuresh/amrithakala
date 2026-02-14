@@ -65,7 +65,16 @@
     "required": "Required"
   },
   "gallery": {
-    "title": "Gallery"
+    "title": "Gallery",
+    "gridTitle": "All Photos",
+    "kathakali": "Kathakali",
+    "chendaMelam": "Chenda Melam",
+    "mohiniyattam": "Mohiniyattam",
+    "theyyam": "Theyyam",
+    "sopanaSangeetham": "Sopana Sangeetham",
+    "dramaStage": "Drama Stage",
+    "koodiyattam": "Koodiyattam",
+    "fusionMusic": "Fusion Music"
   },
   "footer": {
     "copyright": "© {{year}} Amrithakala Creations. All rights reserved.",
