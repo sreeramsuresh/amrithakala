@@ -4,6 +4,8 @@
 A React-based website for Amrithakala Creations, a Kerala arts and cultural organization. Built with React, Vite, MUI (Material UI), and i18next for multilingual support (Malayalam/English).
 
 ## Recent Changes
+- 2026-02-14: Built comprehensive booking form matching Zoho Agreement Form (name, address, phone, drama selection, venue, date/time, payment with UPI, file upload, terms & conditions, e-signature)
+- 2026-02-14: Restored original Shivaji Maharaj mobile background image
 - 2026-02-14: Replaced home page background images with Kerala drama stage pictures (both desktop and mobile versions)
 - 2026-02-14: Configured Vite for Replit environment (port 5000, allowed hosts)
 
