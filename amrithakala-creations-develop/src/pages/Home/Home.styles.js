@@ -61,39 +61,34 @@ export const HeroSection = styled(Box)(({ theme }) => ({
 }));
 
 export const HeroContentWrapper = styled(Box)(({ theme }) => ({
-  position: "relative",
-  zIndex: 1,
   display: "flex",
   alignItems: "stretch",
-  gap: "48px",
-  width: "100%",
+  gap: "32px",
+  marginTop: "24px",
 
   [theme.breakpoints.down("md")]: {
     flexDirection: "column",
     alignItems: "center",
-    gap: "32px",
+    gap: "24px",
   },
 }));
 
 export const HeroImage = styled("img")(({ theme }) => ({
-  height: "100%",
-  width: "auto",
-  maxWidth: "280px",
-  objectFit: "contain",
+  width: "220px",
+  alignSelf: "stretch",
+  objectFit: "cover",
   flexShrink: 0,
-  animation: `${fadeInUp} 1s cubic-bezier(0.22, 1, 0.36, 1) 0.8s forwards`,
-  opacity: 0,
   borderRadius: "12px",
+  border: "1px solid rgba(255, 255, 255, 0.15)",
 
   [theme.breakpoints.down("md")]: {
-    maxWidth: "200px",
-    height: "auto",
-    maxHeight: "250px",
+    width: "100%",
+    height: "250px",
+    alignSelf: "auto",
   },
 
   [theme.breakpoints.down("sm")]: {
-    maxWidth: "160px",
-    maxHeight: "200px",
+    height: "200px",
   },
 }));
 
@@ -101,10 +96,9 @@ export const HeroContent = styled(Box)(({ theme }) => ({
   position: "relative",
   zIndex: 1,
   textAlign: "left",
-  maxWidth: "840px",
+  maxWidth: "960px",
   borderRadius: "16px",
   padding: "48px",
-  marginTop: "28px 0",
 
   backgroundColor: "rgba(0, 0, 0, 0.4)",
   backdropFilter: "blur(6px)",

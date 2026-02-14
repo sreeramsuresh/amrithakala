@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { Box } from "@mui/material";
 import { useTranslation } from "react-i18next";
 import {
   HeroSection,
@@ -29,23 +30,23 @@ const Home = () => {
         },
       })}
     >
-      <HeroContentWrapper>
-        <HeroContent>
-          <HeroTitle>{t("home.title")}</HeroTitle>
-          <HeroDescription>{t("home.description")}</HeroDescription>
-
-          <HeroButtonGroup>
-            <PrimaryButton component={Link} to="/bookings">
-              {t("home.bookNow")}
-            </PrimaryButton>
-
-            <SecondaryButton component={Link} to="/about-us">
-              {t("home.aboutUs")}
-            </SecondaryButton>
-          </HeroButtonGroup>
-        </HeroContent>
-        <HeroImage src={heroInstrument} alt="Traditional instrument" />
-      </HeroContentWrapper>
+      <HeroContent>
+        <HeroTitle>{t("home.title")}</HeroTitle>
+        <HeroContentWrapper>
+          <Box sx={{ flex: 1 }}>
+            <HeroDescription>{t("home.description")}</HeroDescription>
+            <HeroButtonGroup>
+              <PrimaryButton component={Link} to="/bookings">
+                {t("home.bookNow")}
+              </PrimaryButton>
+              <SecondaryButton component={Link} to="/about-us">
+                {t("home.aboutUs")}
+              </SecondaryButton>
+            </HeroButtonGroup>
+          </Box>
+          <HeroImage src={heroInstrument} alt="Traditional instrument" />
+        </HeroContentWrapper>
+      </HeroContent>
     </HeroSection>
   );
 };
