@@ -119,6 +119,7 @@ export const HeroDescription = styled(Typography)(({ theme }) => ({
   color: "rgba(255, 255, 255, 0.85)",
   fontWeight: 400,
   lineHeight: 1.8,
+  whiteSpace: "pre-line",
   marginTop: "24px",
   animation: `${fadeInUp} 1s cubic-bezier(0.22, 1, 0.36, 1) 0.6s forwards`,
   opacity: 0,
