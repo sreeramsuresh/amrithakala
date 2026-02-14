@@ -89,8 +89,7 @@ export const HeroImage = styled("img")(({ theme }) => ({
   flexShrink: 0,
   animation: `${fadeInUp} 1s cubic-bezier(0.22, 1, 0.36, 1) 0.8s forwards`,
   opacity: 0,
-  mixBlendMode: "screen",
-  filter: "drop-shadow(0 4px 20px rgba(255, 200, 100, 0.3))",
+  borderRadius: "12px",
 
   [theme.breakpoints.down("md")]: {
     maxWidth: "200px",
