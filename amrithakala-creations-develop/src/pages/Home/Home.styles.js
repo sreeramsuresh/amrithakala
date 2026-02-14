@@ -25,15 +25,9 @@ export const HeroSection = styled(Box)(({ theme }) => ({
     position: "absolute",
     inset: 0,
     backgroundSize: "cover",
-    backgroundPosition: "right center",
+    backgroundPosition: "center center",
     backgroundRepeat: "no-repeat",
-    transform: "scaleX(-1)",
     zIndex: -2,
-
-    [theme.breakpoints.down("md")]: {
-      backgroundPosition: "center center",
-      transform: "none",
-    },
   },
 
   "&::after": {
